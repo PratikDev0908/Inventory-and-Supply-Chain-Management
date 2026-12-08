@@ -6,7 +6,7 @@ The project transforms operational supply chain data into meaningful insights th
 
 ## 📊 Dashboard Preview
 
-![Inventory and Supply Chain Dashboard](images/dashboard-preview.png)
+![Inventory and Supply Chain Dashboard](dashboard-preview.png)
 
 ## 🎯 Project Objectives
 
